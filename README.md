@@ -3,98 +3,78 @@
 
 <br>
   
-<h1 align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=Hello,+There!+%F0%9F%91%8B;This+is+Durvesh+%E2%9A%A1;Nice+to+meet+you!&center=true&size=30">
-  </a>
-</h1>
+
+# Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) This is Durvesh
+
+I'm a software engineer who builds systems that scale leveraging AI. I map dependencies before writing code. I own what I build & I execute relentlessly.
+
+
+### What I'm known for:
+- Building production-ready React architectures that don't collapse under technical debt
+- Integrating LLMs into real workflows (not just ChatGPT wrappers)
+- Writing APIs that handle edge cases you didn't know existed
+- Debugging distributed systems at 3 AM without panic
+
+### Philosophy: 
+I prioritize working code over perfect code. Technical debt is managed, not eliminated. Documentation exists to prevent future confusion. Refactoring happens when maintenance cost exceeds change cost.
+
+### What drives me:
+- Turning complex problems into elegant systems
+- Integrating AI/LLMs into production workflows
+- Building tools that people actually want to use
+- Shipping fast, iterating faster
+
+### Current focus: 
+AI-powered automation, RAG pipelines, and full-stack applications that leverage modern ML models. 
+
+---
+
+## 🔗 Links
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-667eea?style=for-the-badge&logo=google-chrome&logoColor=white)](https://durvesh-danve.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/durvesh22/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DurvAcee)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:durvesh.danve@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_durvesh__22/)
+
+---
+
+## 🛠 Skills
+
+**Frontend Engineering**
+```
+React • Angular • Next.js • TypeScript • JavaScript • HTML5 • CSS3 • Bootstrap • TailwindCSS
+```
+
+**Backend & Data**
+```
+Python • Django • REST APIs • MySQL • MongoDB • PostgreSQL • Node.js
+```
+
+**AI & Machine Learning**
+```
+OpenAI GPT • Anthropic Claude • Google Gemini • Prompt Engineering • RAG Pipelines
+Vector Databases • Langchain • Hugging Face • Model Fine-tuning • NLP
+```
+
+**DevOps & Tools**
+```
+Git • GitHub Actions • Docker • Vercel • AWS • CI/CD
+```
+---
+
+## 🎯 Currently
+
+- Building AI-powered automation tools for content generation and data processing
+- Experimenting with RAG architectures for context-aware applications
+- Contributing to open-source ML tooling
+- Available for contract work on high-leverage problems
+
+**Response time:** Under 24 hours  
+**Working style:** Async-first, outcome-focused, documentation-driven
+
+---
+
+*"Stay hungry, stay foolish - Steve Jobs."*
 
 </div>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br>
-
-<div>
-
-  ## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width ="25"> &nbsp;My Tech Stack
-
-  ![JavaScript](https://img.shields.io/badge/-JavaScript-0D1117?style=flat&logo=javascript)&nbsp;
-  ![ReactJS](https://img.shields.io/badge/-ReactJS-0D1117?style=flat&logo=react)&nbsp;
-  ![Angular](https://img.shields.io/badge/-Angular-0D1117?style=flat&logo=angular)&nbsp;
-  ![Python](https://img.shields.io/badge/-Python-0D1117?style=flat&logo=python)&nbsp;
-  ![Django](https://img.shields.io/badge/-Django-0D1117?style=flat&logo=django)&nbsp;
-  ![MySQL](https://img.shields.io/badge/-MySQL-0D1117?style=flat&logo=mysql)&nbsp;
-  ![MongoDB](https://img.shields.io/badge/-MongoDB-0D1117?style=flat&logo=mongodb)&nbsp;
-  ![HTML5](https://img.shields.io/badge/-HTML5-0D1117?style=flat&logo=HTML5)&nbsp;
-  ![CSS3](https://img.shields.io/badge/-CSS3-0D1117?style=flat&logo=CSS3&logoColor=1572B6)&nbsp;
-  ![Bootstrap](https://img.shields.io/badge/-Bootstrap-0D1117?style=flat&logo=bootstrap)&nbsp;
-  ![jQuery](https://img.shields.io/badge/-jQuery-0D1117?style=flat&logo=jquery)&nbsp;
-  ![TypeScript](https://img.shields.io/badge/-TypeScript-0D1117?style=flat&logo=typescript)&nbsp;
-  ![Git](https://img.shields.io/badge/-Git-0D1117?style=flat&logo=git)&nbsp;
-  ![GitHub](https://img.shields.io/badge/-GitHub-0D1117?style=flat&logo=github)&nbsp;
-  ![Vercel](https://img.shields.io/badge/-Vercel-0D1117?style=flat&logo=vercel)&nbsp;
-  ![Adobe Experience Manager](https://img.shields.io/badge/-Adobe%20Experience%20Manager-0D1117?style=flat&logo=adobe)&nbsp;
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
-
-<!-- <div>
-
-  <h3>
-    <a href="https://github.com/DurvAcee?tab=repositories" title="Show Repositories"> &nbsp;💻&nbsp;View Repositories 💻</a>
-  </h3>
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br> -->
- 
-<div>
-
-  ## 📊 &nbsp;GitHub Stats
-  <a href="https://github.com/DurvAcee">
-    <img width=400 height=170 align="center" alt="DurvAcee" src="https://github-readme-stats.vercel.app/api?username=DurvAcee&show_icons=true&theme=react&border_color=61dafb&hide_border=true"/>
-  </a>
-  
-  <a href="https://github.com/DurvAcee/github-readme-stats">
-      <img width=400 align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DurvAcee&hide=css,r,html&title_color=61dafb&text_color=ffffff&icon_color=61dafb&bg_color=20232a&langs_count=8&layout=compact&border_color=61dafb&hide_border=true" />
-   </a>
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
-
-<div>
-
-  ## 📫 &nbsp;Get in Touch with me
-
- 
-  [![LinkedIn Badge](https://img.shields.io/badge/-Durvesh_Danve-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/durvesh22/)](https://www.linkedin.com/in/durvesh22/)&nbsp;
-  [![Gmail Badge](https://img.shields.io/badge/-durvesh.danve@gmail.com-red?style=flat-square&logo=Gmail&logoColor=white)](mailto:durvesh.danve@gmail.com)&nbsp;
-  [![Instagram Badge](https://img.shields.io/badge/-_durvesh__22-EB2A08?style=flat-square&logo=Instagram&logoColor=white)](https://www.instagram.com/durvesh__22_/)&nbsp;
-
-  <!-- 
-<div>
-  <img src="https://github.com/Pepyn0/Pepyn0/raw/output/github-contribution-grid-snake.svg" alt="snake"></center>
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br> -->
-
-<!-- <div>
-  
-  ## 💻 &nbsp;Repositories
-  <div width="100%" align="center">
-    <a align="left" href="https://github.com/DurvAcee/ReactJS_openText" title="ReactJS_openText"><img align="left" height="140" src="https://github-readme-stats.vercel.app/api/pin/?username=DurvAcee&repo=ReactJS_openText&theme=react&border_color=61dafb&border_radius=10"></a><a align="right" href="https://github.com/DurvAcee/PopcornFlix" title="PopcornFlix"><img align="right" height="140" width="375" src="https://github-readme-stats.vercel.app/api/pin/?username=DurvAcee&repo=PopcornFlix&theme=react&border_color=61dafb&border_radius=10"></a>
-  </div>
-  <br/><br/><br/><br/><br/>
- 
-
-  <div width="100%" align="center">
-    <a align="left" href="https://github.com/DurvAcee/Voice-Assistant-Friday" title="Voice-Assistant-Friday"><img align="left" height="140" src="https://github-readme-stats.vercel.app/api/pin/?username=DurvAcee&repo=Voice-Assistant-Friday&theme=react&border_color=61dafb&border_radius=10"></a><a align="right" href="https://github.com/DurvAcee/PetFinder" title="PetFinder"><img align="right" height="140" width src="https://github-readme-stats.vercel.app/api/pin/?username=DurvAcee&repo=PetFinder&theme=react&border_color=61dafb&border_radius=10"></a>
-  </div>
-  <br/><br/><br/><br/><br/>
-  
-  </div>
-  
-</div>
-</div> -->
-
-
-
-<!--   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br> -->
