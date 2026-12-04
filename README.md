@@ -43,5 +43,3 @@
 </p>
 
 <a href="https://github.com/durvacee">GitHub</a> · <a href="https://durvesh.runs-on.dev">Website</a>
-
-<p align="center"><sub>Durvesh Danve · Founder profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
