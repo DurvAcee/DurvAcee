@@ -1,80 +1,47 @@
-<div>
-🔴🟡🟢
+## Building in public
 
-<br>
-  
+<div align="center">
 
-# Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) This is Durvesh
+# Durvesh Danve
 
-I'm a software engineer who builds systems that scale leveraging AI. I map dependencies before writing code. I own what I build & I execute relentlessly.
+> Software Engineer
 
-
-### What I'm known for:
-- Building production-ready React architectures that don't collapse under technical debt
-- Integrating LLMs into real workflows (not just ChatGPT wrappers)
-- Writing APIs that handle edge cases you didn't know existed
-- Debugging distributed systems at 3 AM without panic
-
-### Philosophy: 
-I prioritize working code over perfect code. Technical debt is managed, not eliminated. Documentation exists to prevent future confusion. Refactoring happens when maintenance cost exceeds change cost.
-
-### What drives me:
-- Turning complex problems into elegant systems
-- Integrating AI/LLMs into production workflows
-- Building tools that people actually want to use
-- Shipping fast, iterating faster
-
-### Current focus: 
-AI-powered automation, RAG pipelines, and full-stack applications that leverage modern ML models. 
-
----
-
-## 🔗 Links
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-667eea?style=for-the-badge&logo=google-chrome&logoColor=white)](https://durvesh-danve.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/durvesh22/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DurvAcee)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:durvesh.danve@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_durvesh__22/)
-
----
-
-## 🛠 Skills
-
-**Frontend Engineering**
-```
-React • Angular • Next.js • TypeScript • JavaScript • HTML5 • CSS3 • Bootstrap • TailwindCSS
-```
-
-**Backend & Data**
-```
-Python • Django • REST APIs • MySQL • MongoDB • PostgreSQL • Node.js
-```
-
-**AI & Machine Learning**
-```
-OpenAI GPT • Anthropic Claude • Google Gemini • Prompt Engineering • RAG Pipelines
-Vector Databases • Langchain • Hugging Face • Model Fine-tuning • NLP
-```
-
-**DevOps & Tools**
-```
-Git • GitHub Actions • Docker • Vercel • AWS • CI/CD
-```
----
-
-## 🎯 Currently
-
-- Building AI-powered automation tools for content generation and data processing
-- Experimenting with RAG architectures for context-aware applications
-- Contributing to open-source ML tooling
-- Available for contract work on high-leverage problems
-
-**Response time:** Under 24 hours  
-**Working style:** Async-first, outcome-focused, documentation-driven
-
----
-
-*"Stay hungry, stay foolish - Steve Jobs."*
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=durvacee&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F58652202%3Fu%3Dd94d54a3e2ee0105b94b68797c97975628e8e8b5%26v%3D4" alt="durvacee hero visual" />
+</p>
 
 </div>
+
+## The point of view
+
+> Member of Technical Staff - III | Software Engineer | Gen AI
+
+- 📍 Based in **Pune, India**
+- 🏢 Working at **@Cohesity**
+- 🌐 [Website](https://durvesh.runs-on.dev)
+- 👥 **9** followers · **6** following
+
+*Small, useful work over vague claims.*
+
+## Products and proof
+
+<table>
+<tr><td width="32%"><b><a href="https://github.com/DurvAcee/digital-twin">digital-twin</a></b></td><td>An end-to-end AI Digital Twin &amp; persona web app built with Next.js 15, FastAPI, Gemini 3.5 Flash, and Serverless │ AWS Lambda (S3, CloudFront, SSE streaming, Docker)<br/><sub>TypeScript · 0 stars</sub></td></tr>
+<tr><td width="32%"><b><a href="https://github.com/DurvAcee/StreamScape">StreamScape</a></b></td><td>A Single Page Application inspired from Netflix. Made using Angular<br/><sub>HTML · 0 stars</sub></td></tr>
+</table>
+
+## Momentum
+
+<table>
+<tr><td align="center"><b>19</b><br/><sub>repos</sub></td><td align="center"><b>3</b><br/><sub>stars</sub></td><td align="center"><b>25</b><br/><sub>contributions</sub></td></tr>
+</table>
+
+## Start a conversation
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=durvacee&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F58652202%3Fu%3Dd94d54a3e2ee0105b94b68797c97975628e8e8b5%26v%3D4" alt="durvacee social visual" />
+</p>
+
+<a href="https://github.com/durvacee">GitHub</a> · <a href="https://durvesh.runs-on.dev">Website</a>
+
+<p align="center"><sub>Durvesh Danve · Founder profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
